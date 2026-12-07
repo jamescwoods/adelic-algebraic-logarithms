@@ -1,0 +1,18 @@
+A  author's case: 2 centres, torus parts distinct: False, characters distinct: False, (J): True; rows 30, columns 126, rank 30  FULL
+   minor on the leftmost independent columns: 292162779488452608/7450580596923828125
+B  three markers on one torus point, order <= 2, degree <= 6: rows 45, columns 210, rank 43 (line count predicts 43)
+B  three markers on one torus point, order <= 2, degree <= 7: rows 45, columns 330, rank 44 (line count predicts 44)
+B  three markers on one torus point, order <= 2, degree <= 8: rows 45, columns 495, rank 45 (line count predicts 45)
+C  3x3 box, torus (2,3)^(c1-c2), marker c1+c2: 9 centres, torus parts distinct: False, characters distinct: False, (J): True; rows 135, columns 495, rank 135  FULL
+D  equal first character, different torus points, different markers: 2 centres, torus parts distinct: True, characters distinct: False, (J): True; rows 30, columns 126, rank 30  FULL
+E  fibre count: 3 centres x 4 pure additive jets = 12 against 21 monomials in X
+E  weighted packet (omega=1, u=4, w=(1,6), theta=1/3, H=12), three markers on one torus point: 3 centres, torus parts distinct: False, characters distinct: False, (J): True; rows 48, columns 540, rank 48  FULL
+E2 same with theta=2/3: fibre count 30 against 21; rows 93, columns 540, rank 84 (must lose at least 9)
+F  n = 3, two markers on one torus point, order <= 2, degree <= 4: rows 42, columns 126, rank 41 (line count predicts 41)
+F  n = 3, two markers on one torus point, order <= 2, degree <= 5: rows 42, columns 252, rank 42 (line count predicts 42)
+N  negative control, one full point listed twice: 2 centres, torus parts distinct: False, characters distinct: False, (J): False; rows 30, columns 126, rank 15  DEFICIENT
+ALL CHECKS PASSED
+
+real	0m4.763s
+user	0m4.742s
+sys	0m0.020s

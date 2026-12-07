@@ -1,0 +1,7 @@
+L = 100, v_5(log beta) = 3, tuple (h0, h1) = (-394140, 1), v_5(L*h0 + h1*log beta) = 11, offset valuation = 100
+rows 16, columns 17; minor without column (1, 0)
+embedding tau0: transport identity holds to 5-adic precision 520 (entries have valuation >= 0); labels 1910; v_5(det) = 366 >= bound from distinct labels = 61
+embedding tau1: transport identity holds to 5-adic precision 520 (entries have valuation >= 0); labels 1910; v_5(det) = 366 >= bound from distinct labels = 61
+inverted base, tau0: transport identity holds to 5-adic precision 220 (entries have valuation >= -300, so the offsets are non-integral); v_5(det) = -1643 >= bound = -2364
+global Z = 2^16 * Delta in Z[i]: non-zero, 1138 and 1 decimal digits; valuation at (1+2i): 366, at (1-2i): 366; local values: 366 and 366
+ALL CHECKS PASSED

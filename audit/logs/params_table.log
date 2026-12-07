@@ -1,0 +1,9 @@
+Direct, n=1              A=1237/1250 kappa=9897/10000 C=101/100 : 8 checks, all hold
+     A*C^z = 0.999496000, kappa/(A*C^(z-1)) = 1.000101051, C^n*kappa = 0.999597000, C^z*theta = 0.989800000
+Direct, n=2              A=1973/2000 kappa=19731/20000 C=100671/100000 : 8 checks, all hold
+     A*C^z = 0.993119415, kappa/(A*C^(z-1)) = 1.000050684, C^n*kappa = 0.999833920, C^z*theta = 0.986575800
+Conjugate rho_+=2, n=1   A=1973/2000 kappa=49657/50000 C=10067/10000 : 8 checks, all hold
+     A*C^z = 0.999763384, kappa/(A*C^(z-1)) = 1.000030661, C^n*kappa = 0.999794038, C^z*theta = 0.993175992
+Conjugate rho_+=2, n=2   A=24623/25000 kappa=197979/200000 C=12563/12500 : 8 checks, all hold
+     A*C^z = 0.994873012, kappa/(A*C^(z-1)) = 1.000011116, C^n*kappa = 0.999898287, C^z*theta = 0.989903294
+ALL CHECKS PASSED

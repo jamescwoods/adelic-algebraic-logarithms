@@ -1,0 +1,14 @@
+== inert 2, phi = (1+sqrt5)/2, x^2 = x + 1
+phi^6 - 1 = 4 phi^3: (Fraction(5, 1), Fraction(8, 1)) (Fraction(1, 1), Fraction(2, 1))
+log_2(phi) = a + b*phi with v_2(a) = 1, v_2(b) = 2
+v_2(log_2 phi) = 1 ; coefficients mod 2^16 in the basis (1, phi): (45370, 40332)
+max over s of v_2(N(log phi - s)) on the grid = 4, so dist(log_2 phi, Q_2) = 2^-2
+== ramified 2, eta = 1 + sqrt2, x^2 = 2x + 1
+eta^4 - 1 = 4 sqrt2 eta^2: (Fraction(5, 1), Fraction(12, 1))
+log_2(eta) = c*sqrt2 with v_2(c) = 0, v_2(log eta) = v_2(norm)/2 = 1/2; coefficients mod 2^16 in (1, eta): (34317, 31219)
+max over s of v_2(N(log eta - s)) on the grid = 1, so dist(log_2 eta, Q_2) = 2^-(1/2)
+== split 11, phi = 8 mod 11
+v_11(log_11 phi) = 1 ; log on the two branches are opposite mod 11^20 ; v_11(433 log_11 phi - 1254) = 6
+branch logs mod 11^16: 25460249392423395 20489480471148766
+v_2(log_2 5) = 2, so log(sqrt5) = (1/2) log_2 5 is in Q_2 with valuation 1
+ALL CHECKS PASSED

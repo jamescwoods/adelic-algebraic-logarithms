@@ -1,0 +1,14 @@
+n=1, d=2, rho=1, grid rank z=1: rate 21/10, theta=49/50, A=1237/1250, B=9897/10000, C=101/100, eta=1/50000, m=1000000000, gap=74023/625000000; volume, separation, height, labelled collision pass.
+n=2, d=2, rho=2, grid rank z=1: rate 31/10, theta=49/50, A=1973/2000, B=19731/20000, C=100671/100000, eta=1/50000, m=2000000000, gap=88837/1000000000; volume, separation, height, labelled collision pass.
+n=1, d=2, rho=1, grid rank z=2: rate 31/10, theta=49/50, A=1973/2000, B=49657/50000, C=10067/10000, eta=1/50000, m=1000000000, gap=88837/1000000000; volume, separation, height, labelled collision pass.
+n=2, d=2, rho=2, grid rank z=2: rate 41/10, theta=49/50, A=24623/25000, B=197979/200000, C=12563/12500, eta=1/50000, m=2000000000, gap=1140457/12500000000; volume, separation, height, labelled collision pass.
+Exact corrected two-log jet [t s^2 U^gamma] at split 11, gamma=0,1,2, and exponential centre identity agree mod 11^9.
+phi at 11, roots 8,4 mod 11; branch logs mod 11^16 = [25460249392423395, 20489480471148766].
+v_11(433 log(phi) - (1254)) = 6 on the branch 8 mod 11.
+L=29040; inert log(phi)=(45370, 40332) in basis (1,phi), ramified log(eta)=(34317, 31219) in basis (1,eta), mod 2^16.
+Q=4 grid, dim=1, conjugate=False, 4x4 truncated Taylor block: v_11(det)=6, labelled Cauchy--Binet verified.
+Q=4 grid, dim=2, conjugate=False, 4x4 truncated Taylor block: v_11(det)=6, labelled Cauchy--Binet verified.
+Q=4 grid, dim=1, conjugate=True, 4x4 truncated Taylor block: v_11(det)=6, labelled Cauchy--Binet verified.
+Q=4 grid, dim=2, conjugate=True, 4x4 truncated Taylor block: v_11(det)=6, labelled Cauchy--Binet verified.
+Two identical torus centres with different affine markers: full two-jet matrix 30x126, rank 30, original-column minor 292162779488452608/7450580596923828125.
+Quadratic chart 8x8: Delta=-9/50 + 9*sqrt(5)/100, integral norm N(Z)=-1511654400.
